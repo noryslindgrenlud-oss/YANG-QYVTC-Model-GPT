@@ -1,0 +1,14 @@
+*.blend[0-9]*
+*.blend@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+animation/*.blend
+!animation/evening.blend
+animation/integrated/
+*.sqlite*
+*.zip
+*.mp4
+静帧/
+出图/
